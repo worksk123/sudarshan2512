@@ -3,74 +3,89 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#1b1512">
-<title>Sudarshan | మార్కెట్ మాట్లాడుతుంది</title>
-<meta name="description" content="Every candle says something. Learn to read it in Telugu.">
+<meta name="theme-color" content="#f5fbff">
+<title>సుదర్శన్ | స్టాక్ మార్కెట్ నేర్చుకోండి</title>
+<meta name="description" content="స్టాక్ మార్కెట్ నేర్చుకోండి, సులభంగా, తెలుగులో.">
 <link rel="icon" href="icon.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;600&family=Ramabhadra&family=Sora:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@600&family=Noto+Sans+Telugu:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#1b1512;--or:#ff7a1a;--soft:#6a5f59;--up:#0a8a55;--dn:#cf2e2e}
+:root{--ink:#0f172a;--soft:#5b6880;--blue:#1f86e8;--violet:#5b63ee;--line:#e3e9f3;--grad:linear-gradient(95deg,var(--blue),var(--violet))}
 *{box-sizing:border-box;margin:0}
-body{background:#ece8e6;color:var(--ink);font:400 16px/1.45 "Noto Sans Telugu",system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
-main{max-width:460px;margin:auto;min-height:100svh;background:#fff;display:flex;flex-direction:column}
-.pic{position:relative;height:clamp(196px,31svh,330px);background:var(--ink)}
-.pic img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 22%}
-.pic p{position:absolute;left:14px;top:14px;background:var(--ink);color:#fff;font:700 18px/1 Sora,sans-serif;padding:10px 13px;border-radius:6px}
-/* headline is what he is saying into the mic */
-.say{position:relative;margin:-34px 14px 0;background:var(--or);border-radius:20px;padding:15px 17px 13px;animation:up .5s both cubic-bezier(.2,1.2,.4,1)}
-.say::before{content:"";position:absolute;left:52%;top:-19px;border:solid transparent;border-width:0 6px 20px 24px;border-bottom-color:var(--or)}
-@keyframes up{from{transform:translateY(16px) scale(.97);opacity:0}}
-h1{font:400 clamp(25px,7.600vw,34px)/1.28 Ramabhadra,"Noto Sans Telugu",sans-serif;text-wrap:balance}
-.say p{font-size:15.5px;line-height:1.35;font-weight:600;margin-top:7px}
-.go{padding:14px 14px 0}
-#join{display:grid;grid-template-columns:1fr auto;align-items:center;width:100%;min-height:64px;padding:8px 8px 8px 20px;border:0;border-radius:14px;background:var(--ink);color:#fff;text-align:left;cursor:pointer;font:700 18.5px/1.3 Sora,sans-serif;letter-spacing:-.02em}
-#join small{display:block;font:400 14px/1.4 "Noto Sans Telugu",sans-serif;letter-spacing:0;color:#0000ff}
-#join i{display:grid;place-items:center;width:50px;height:48px;border-radius:9px;background:var(--or);overflow:hidden}
-#join svg{width:25px;color:var(--ink);animation:fly 2.4s infinite}#join:active{transform:scale(.985)}
-@keyframes fly{0%,55%{transform:none}72%{transform:translate(34px,-26px)}73%{transform:translate(-34px,26px)}90%,to{transform:none}}
-#msg{text-align:center;font-size:14.5px}#msg:not(:empty){margin-top:7px}
-.talk{padding:13px 14px 0}
-.cue{font-weight:600;line-height:1.35}.cue span{color:var(--soft);font-weight:400}
-.row{display:grid;grid-template-columns:repeat(5,1fr);margin-top:4px}
-.row button{position:relative;border:0;background:none;padding:6px 0 12px;cursor:pointer;height:clamp(84px,13svh,132px)}
-.row svg{height:100%;max-width:100%;opacity:.38;transition:opacity .2s,transform .25s cubic-bezier(.2,1.6,.4,1)}
-.row [aria-pressed=true] svg{opacity:1;transform:translateY(-4px)}
-.row [aria-pressed=true]::after{content:"";position:absolute;left:calc(50% - 9px);bottom:-1px;border:solid transparent;border-width:0 9px 10px;border-bottom-color:#f1edeb}
-.cap{background:#f1edeb;border-radius:14px;padding:11px 15px;min-height:88px}
-.cap b{display:block;font-weight:600;line-height:1.42}.cap span{display:block;color:var(--soft);font-size:15px;line-height:1.35;margin-top:2px}
-footer{margin-top:auto;padding:12px 14px calc(12px + env(safe-area-inset-bottom));font-size:12.5px;line-height:1.45;color:var(--soft);text-align:center}
-.srs{display:inline-flex;align-items:center;gap:9px;margin-top:8px;min-height:40px;padding:0 15px 0 12px;border-radius:9px;background:var(--ink);color:#fff;font:600 14.5px/1 "Noto Sans Telugu",sans-serif;text-decoration:none}
-.srs i{display:flex;gap:2.500px;align-items:center;height:16px}.srs i u{width:3px;height:100%;border-radius:2px;background:var(--or);animation:eq 1s infinite alternate ease-in-out}
-.srs u:nth-child(1){animation-delay:-.2s}.srs u:nth-child(2){animation-delay:-.7s}.srs u:nth-child(3){animation-delay:-.45s}.srs u:nth-child(4){animation-delay:-.95s}@keyframes eq{from{transform:scaleY(.25)}}
-button:focus-visible,a:focus-visible{outline:3px solid var(--or);outline-offset:2px}
-@media(max-height:700px){.pic{height:170px}.say{padding:10px 15px 9px}h1{font-size:23px}.say p{font-size:14.5px}.go{padding-top:10px}#join{min-height:58px}.talk{padding-top:9px}.cue{font-size:14.5px}.row button{height:74px;padding:2px 0 10px}.cap{padding:7px 13px;min-height:72px;font-size:14.5px}.cap b{line-height:1.35}.cap span{font-size:13.5px}footer{padding:6px 12px 8px;font-size:12px;line-height:1.35}.srs{margin-top:5px;min-height:34px}}
+body{color:var(--ink);background:linear-gradient(165deg,#f4fbff,#fbfcff 45%,#f8f5ff) no-repeat #f8f5ff;font:400 14px/1.5 Lexend,"Noto Sans Telugu",system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+main{max-width:452px;min-height:100svh;margin:auto;padding:20px 16px calc(18px + env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.live{display:flex;align-items:center;gap:8px;padding:6px 14px;border:1px solid var(--line);border-radius:99px;background:#fff;box-shadow:0 3px 12px #1e40af12;font-size:13px;line-height:1.5}
+.live i{width:8px;height:8px;border-radius:50%;background:#16a34a;animation:live 1.8s infinite}
+@keyframes live{from{box-shadow:0 0 0 0 #16a34a66}70%,to{box-shadow:0 0 0 8px #16a34a00}}
+.photo{position:relative;width:146px;height:146px;margin-top:8px;padding:9px}
+.photo::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(#0ea5e9,#4f6bf0 35%,#8b5cf6 55%,#ec4899 78%,#0ea5e9);animation:spin 7s linear infinite}
+.photo::after{content:"";position:absolute;inset:5px;border-radius:50%;background:#fff}
+.photo img{position:relative;z-index:1;display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 22%}
+@keyframes spin{to{transform:rotate(1turn)}}
+h1{display:flex;align-items:center;gap:9px;margin-top:8px;font-weight:800;font-size:34px;line-height:1.45}
+h1 svg{width:25px;flex:none}
+.sub{color:var(--soft);font-size:14.5px}
+h2{margin-top:4px;font-weight:700;font-size:clamp(18.5px,5.75vw,24px);line-height:1.5;text-wrap:balance;color:var(--blue);background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.go{position:relative;width:100%;margin-top:14px}
+#join{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:78px;padding:12px 14px;border:0;border-radius:16px;background:var(--grad);box-shadow:0 12px 28px #4f6bf04d;color:#fff;font:700 clamp(17px,5vw,20.5px)/1.45 "Noto Sans Telugu",system-ui,sans-serif;cursor:pointer;overflow:hidden;transition:transform .12s}
+#join:active{transform:scale(.98)}
+#join::after{content:"";position:absolute;inset:0;width:45%;background:linear-gradient(100deg,transparent,#ffffff40,transparent);transform:translateX(-120%);animation:sweep 3.4s infinite}
+@keyframes sweep{55%,to{transform:translateX(340%)}}
+#join i{display:grid;place-items:center;flex:none;width:36px;height:36px;border-radius:50%;background:#ffffff38}
+#join i svg{width:18px;margin-left:-2px}
+#join .ar{flex:none;width:22px;animation:nudge 1.6s infinite ease-in-out}
+@keyframes nudge{50%{transform:translateX(5px)}}
+.st{position:absolute;z-index:1;width:13px;fill:#fbbf24;pointer-events:none;animation:star 2.2s infinite ease-in-out}
+.st:nth-of-type(1){right:20%;top:-8px}.st:nth-of-type(2){left:29%;bottom:-8px;animation-delay:-.8s}.st:nth-of-type(3){right:10%;bottom:-7px;width:9px;animation-delay:-1.5s}
+@keyframes star{0%,to{transform:scale(.3) rotate(0);opacity:.2}50%{transform:scale(1.1) rotate(45deg);opacity:1}}
+#msg{font-size:14px}#msg:not(:empty){margin-top:8px}
+.card{width:calc(100% - 10px);margin-top:20px;padding:14px;border:1px solid var(--line);border-radius:22px;background:#fff;box-shadow:0 14px 34px #1e3a8a14}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tri p{padding:9px 4px 10px;border-radius:14px;background:#f3f7ff;color:var(--soft);font-size:12px}
+.tri b{display:block;font-weight:700;font-size:17px;line-height:1.6;color:#2b78ea}
+ul{list-style:none;padding:0;margin-top:8px;text-align:left}
+li{display:flex;align-items:center;gap:12px;padding:8px 4px}
+li+li{border-top:1px solid var(--line)}
+li>i{display:grid;place-items:center;flex:none;width:36px;height:36px;border-radius:10px;background:#e4f0ff}
+li>i svg{width:20px}
+li b{display:block;font-weight:600;font-size:14.5px;line-height:1.4}
+li span{display:block;color:var(--soft);font-size:13.5px;line-height:1.4}
+footer{margin-top:14px;color:var(--soft);font-size:12px;line-height:1.5}
+footer b{color:var(--ink);font-weight:700}
+.srs{display:inline-flex;align-items:center;min-height:36px;margin-top:8px;padding:0 18px;border-radius:99px;background:linear-gradient(90deg,#5b63ee,#0b84d8,#5b63ee) 0/200%;color:#fff;font:600 13.5px/1 Lexend,sans-serif;text-decoration:none;animation:flow 3s linear infinite}
+@keyframes flow{to{background-position:-200%}}
+button:focus-visible,a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@media(max-height:700px){main{padding-top:12px}.photo{width:118px;height:118px;padding:8px}h1{font-size:29px;margin-top:3px}#join{min-height:68px}.go{margin-top:9px}.card{margin-top:16px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <main>
-<div class="pic"><img src="sudarshan.webp" width="804" height="720" alt="Sudarshan"><p>Sudarshan</p></div>
-<section class="say"><h1>మార్కెట్ మాట్లాడుతుంది. మీకు అర్థమవుతోందా?</h1><p lang="en">The market talks. Do you understand it?</p></section>
-<div class="go"><button id="join"><span>Request to Join Channel<small>మా టెలిగ్రామ్ ఛానెల్‌లో చేరండి</small></span><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.900 3.600 18.700 19.700c-.2 1.100-.9 1.400-1.800.9l-4.900-3.600-2.400 2.300c-.3.300-.5.500-1 .5l.4-5L18 6.600c.4-.4-.1-.6-.6-.2L6.200 13.400l-4.800-1.500c-1-.3-1-1 .2-1.500L20.400 2.900c.9-.3 1.700.2 1.500.7z"/></svg></i></button><p id="msg" role="status"></p></div>
-<section class="talk"><p class="cue">క్యాండిల్ ఏం చెబుతోంది? నొక్కి చూడండి <span lang="en">Tap one</span></p>
-<div class="row" id="row"></div>
-<div class="cap" aria-live="polite"><b id="te"></b><span id="en" lang="en"></span></div></section>
-<footer>ఇది విద్య కోసం మాత్రమే. లాభాలకు హామీ లేదు, నష్టం వచ్చే ప్రమాదం ఉంది.<br><span lang="en">For education only. Trading involves risk of loss.</span><br><a class="srs" href="https://t.me/srsagency" target="_blank" rel="noopener"><i aria-hidden="true"><u></u><u></u><u></u><u></u></i>Ads by SRS Agency</a></footer>
+<p class="live"><i></i>టెలిగ్రామ్ ఛానల్ యాక్టివ్‌గా ఉంది</p>
+<div class="photo"><img src="sudarshan.webp" width="804" height="720" alt="సుదర్శన్"></div>
+<h1>సుదర్శన్<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#229ed9"/><path d="M7.500 12.300l3 3 6-6.300" fill="none" stroke="#fff" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg></h1>
+<p class="sub">స్టాక్ మార్కెట్ లెర్నింగ్ • తెలుగులో</p>
+<h2>స్టాక్ మార్కెట్ నేర్చుకోండి — సులభంగా</h2>
+<div class="go">
+<button id="join"><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.900 3.600 18.700 19.700c-.2 1.100-.9 1.400-1.800.9l-4.900-3.600-2.400 2.300c-.3.300-.5.500-1 .5l.4-5L18 6.600c.4-.4-.1-.6-.6-.2L6.200 13.400l-4.800-1.500c-1-.3-1-1 .2-1.500L20.400 2.900c.9-.3 1.700.2 1.500.7z"/></svg></i><span>టెలిగ్రామ్ ఛానల్‌లో చేరండి</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h20M16 6l6 6-6 6"/></svg></button>
+<svg class="st" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0l2.500 7.500L20 10l-7.500 2.500L10 20l-2.500-7.500L0 10l7.500-2.500z"/></svg><svg class="st" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0l2.500 7.500L20 10l-7.500 2.500L10 20l-2.500-7.500L0 10l7.500-2.500z"/></svg><svg class="st" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0l2.500 7.500L20 10l-7.500 2.500L10 20l-2.500-7.500L0 10l7.500-2.500z"/></svg>
+</div>
+<p id="msg" role="status"></p>
+<section class="card">
+<div class="tri"><p><b>రోజూ</b>అప్‌డేట్స్</p><p><b>తెలుగు</b>భాషలో</p><p><b>సులభం</b>వివరణలు</p></div>
+<ul>
+<li><i><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2" y="9" width="4" height="9" rx="1" fill="#16a34a"/><rect x="8" y="3" width="4" height="15" rx="1" fill="#ef4444"/><rect x="14" y="6" width="4" height="12" rx="1" fill="#2b78ea"/></svg></i><div><b>నిఫ్టీ &amp; బ్యాంక్ నిఫ్టీ బేసిక్స్</b><span>ఇండెక్స్‌ల గురించి మొదటి నుంచి తెలుసుకోండి</span></div></li>
+<li><i><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 2v16" stroke="#16a34a" stroke-width="1.600" stroke-linecap="round"/><rect x="3" y="6" width="6" height="8" rx="1" fill="#16a34a"/><path d="M14 1v15" stroke="#ef4444" stroke-width="1.600" stroke-linecap="round"/><rect x="11" y="4" width="6" height="7" rx="1" fill="#ef4444"/></svg></i><div><b>చార్ట్ &amp; ప్రైస్ యాక్షన్</b><span>చార్ట్ చదవడం నేర్చుకోండి</span></div></li>
+<li><i><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l7 2.500v6c0 4.500-3 7.700-7 9.500-4-1.800-7-5-7-9.500v-6z" fill="#2b78ea"/><path d="M10 1v18c-4-1.800-7-5-7-9.500v-6z" fill="#6fb1fb"/></svg></i><div><b>రిస్క్ మేనేజ్‌మెంట్</b><span>రిస్క్‌ను నియంత్రించడం నేర్చుకోండి</span></div></li>
+</ul>
+</section>
+<footer><b>గమనిక:</b> ఇది విద్యా ప్రయోజనాల కోసం మాత్రమే. SEBI రిజిస్టర్డ్ కాదు; పెట్టుబడి సలహా ఇవ్వబడదు. ట్రేడింగ్‌లో మార్కెట్ రిస్క్ ఉంటుంది.<br><a class="srs" href="https://t.me/srsagency" target="_blank" rel="noopener">Ads by SRS Agency</a></footer>
 </main>
 <script>
 const PIXEL_ID="2604172646762147", TELEGRAM_LINK="https://t.me/+tO9CuFvPNpZmYzNl", EVENT="Subscribe";
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
 fbq('init',PIXEL_ID);fbq('track','PageView');
 const $=i=>document.getElementById(i),c=n=>(document.cookie.match('(?:^|; )'+n+'=([^;]*)')||[])[1];
-// candles: [name, high, bodyTop, bodyBottom, low, up?, Telugu, English]
-const C=[['Hammer',14,18,38,96,1,'“అమ్మేవాళ్లు నన్ను కిందకి లాగారు. కొనేవాళ్లు మళ్లీ పైకి తెచ్చారు.”','Hammer: sellers pulled me down, buyers brought me back up.'],['Doji',10,51,56,96,1,'“ఈరోజు ఎవరూ గెలవలేదు. మార్కెట్ ఇంకా నిర్ణయించుకోలేదు.”','Doji: nobody won today. The market is undecided.'],['Bullish candle',6,12,90,96,1,'“రోజంతా కొనేవాళ్లదే పైచేయి.”','Strong green: buyers stayed in control all day.'],['Shooting star',8,66,86,90,0,'“నేను పైకి వెళ్లాను. కానీ అమ్మేవాళ్లు కిందకి తోసేశారు.”','Shooting star: I went up, but sellers pushed me back down.'],['Bearish candle',6,12,90,96,0,'“రోజంతా అమ్మేవాళ్లదే పైచేయి.”','Strong red: sellers stayed in control all day.']];
-$('row').innerHTML=C.map(([n,h,t,b,l,u],i)=>`<button type="button" aria-label="${n}" data-i="${i}"><svg viewBox="0 0 40 104" aria-hidden="true" style="color:var(--${u?'up':'dn'})"><path d="M20 ${h}V${l}" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><rect x="6" y="${t}" width="28" height="${b-t}" rx="4" fill="currentColor"/></svg></button>`).join('');
-const pick=i=>{[...$('row').children].forEach((b,k)=>b.setAttribute('aria-pressed',k===i));$('te').textContent=C[i][6];$('en').textContent=C[i][7]};
-let at=0;pick(0);
-// goes through the candles once so visitors see they respond, stops on first tap
-const auto=matchMedia('(prefers-reduced-motion:reduce)').matches?0:setInterval(()=>{pick(++at%5);if(at===5)clearInterval(auto)},3200);
-$('row').onclick=e=>{const b=e.target.closest('button');if(b){clearInterval(auto);pick(+b.dataset.i)}};
 // Bot connected: server sends Subscribe on the real join request. Bot not connected yet: Subscribe fires on click.
 const store={get(){try{return localStorage.getItem('v')}catch(e){return null}},set(v){try{localStorage.setItem('v',v)}catch(e){}}};let sent=false;
 $('join').onclick=async()=>{const b=$('join');b.disabled=true;$('msg').textContent='Telegram ఓపెన్ అవుతోంది...';let link=TELEGRAM_LINK,wait=0;
